@@ -7,3 +7,6 @@ This repository contains the LiveScripts we use in ISETCam.  In some cases, when
    * [photonsElectrons.mlx](https://htmlpreview.github.io/?https://github.com/ISET/psych221/blob/master/photonsElectrons.html)
 
 
+### Color matching basics
+
+   * [Color_3a_Matching.mlx](https://htmlpreview.github.io/?https://github.com/ISET/psych221/blob/master/Color_3a_Matching.html)
