@@ -9,4 +9,4 @@ This repository contains the LiveScripts we use in ISETCam.  In some cases, when
 
 ### Color matching basics
 
-   * [ColorMatching](https://htmlpreview.github.io/?https://github.com/ISET/psych221/blob/master/Color_3a_Matching.html)
+   * [ColorMatching](https://htmlpreview.github.io/?https://github.com/ISET/psych221/blob/master/Color_03a_Matching.html)
