@@ -4,7 +4,7 @@ This repository contains various bits of ISETCam related code that are class tut
 
 The class tutorials are - unsurprisingly - in the directory called class_tutorials.
 
-The class covers the material the tutorials in roughly this order:
+## The class covers the material the tutorials in roughly this order:
  
 * ImageFormation
 * Sensor 
@@ -12,4 +12,7 @@ The class covers the material the tutorials in roughly this order:
 * Metrics
 * Display
 
-Your homework assignments include reading the tutorials, running them yourself, modifying the parameters, and thinking about the questions embedded in them.  
+## Your homework assignments include reading the tutorials, running them yourself, modifying the parameters, and thinking about the questions embedded in them.
+
+Coverage gaps or improvements of these tutorials can be a good topic for a class project.
+
