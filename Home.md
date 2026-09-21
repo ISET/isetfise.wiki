@@ -1,12 +1,15 @@
-Welcome to the Image Systems Engineering (Psych 221) wiki!
+# Welcome to the Image Systems Engineering (Psych 221) wiki!
 
-This repository contains the LiveScripts we use in ISETCam.  In some cases, when the scripts are supplementary, I also created HTML files for the LiveScripts and link them here. 
+This repository contains various bits of ISETCam related code that are class tutorials. When the scripts are supplementary, I also created HTML files for the scripts, and I link the text book or class information here. 
 
-### Why are sensor electrons Poisson distributed?
+The class tutorials are - unsurprisingly - in the directory called class_tutorials.
 
-   * [photonsElectrons.mlx](https://htmlpreview.github.io/?https://github.com/ISET/psych221/blob/master/photonsElectrons.html)
+The class covers the material the tutorials in roughly this order:
+ 
+* ImageFormation
+* Sensor 
+* Color
+* Metrics
+* Display
 
-
-### Color matching basics
-
-   * [Color_03a_Matching.mlx](https://htmlpreview.github.io/?https://github.com/ISET/psych221/blob/master/Color_03a_Matching.html)
+Your homework assignments include reading the tutorials, running them yourself, modifying the parameters, and thinking about the questions embedded in them.  
